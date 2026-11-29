@@ -1,85 +1,30 @@
-# Welcome to My GitHub Profile 👋
+### Raul de Maio
 
-Hi there! I'm [Raul], a passionate **Data Scientist** and **Manager at OpenEconomics**. I specialize in leveraging data to drive insights and innovations that impact business and society. On this profile, you'll find a collection of my personal projects and experiments in the realm of data science, machine learning, and modeling.
+I build tools for mathematical modeling, data analysis, and agent-assisted engineering, with explicit assumptions, testable boundaries, and documented trade-offs.
 
----
+### Data Products & Decision Tools
 
-## 🚀 About Me
+- **[finance-os · GBI planner](https://github.com/radema/finance-os)** — Local investing prototype: goals, transactions, and market assumptions feed deterministic and Monte Carlo projections. A pure calculation engine sits behind a local REST API and React UI; SQLite keeps records on your machine. (`TypeScript`)
+- **[Healthcare Accessibility Heatmap](https://openrisk.vercel.app/)** — Interactive map of access to Italian emergency hospitals. The [build retrospective](https://errediemme.substack.com/p/vibe-coding-a-data-product) explains the routing pipeline, data-quality interventions, and why the initial API architecture was excessive.
+- **[datascience-personal-templates](https://github.com/radema/datascience-personal-templates)** — Cookiecutter starter separating raw data, features, model inputs, and reports, with Conda setup, pytest, notebook linting, and documentation commands. A lightweight starting point for personal experiments. (`Python`)
 
-- 🔭 I’m currently working as a **Data Scientist** and **Manager** at [OpenEconomics](https://www.openeconomics.eu/), leading my team in exploring data-driven solutions for economic challenges.
-- 🌱 I’m currently learning more about **graph neural networks** and **Causal AI** to further enhance my ability to solve complex problems with machine learning techniques.
-- 👯 I collaborate with **projects** related to **data science**, and I love sharing knowledge with the community.
-- 💬 Ask me about **data science**, **machine learning**, **mathematical modeling**, or anything related to data analysis and technology.
-- 📫 How to reach me: [mail](mailto:rauldemaio@gmail.com) or [linkedin](https://www.linkedin.com/in/rauldemaio/)
+### Numerical Methods & Machine Learning
 
----
+- **[matrix_balancing](https://github.com/radema/matrix_balancing)** — Reconcile matrices with target row and column totals using RAS, GRAS, and MRGRAS implementations, with dense/sparse operations and controlled shocks. [Algorithms](https://github.com/radema/matrix_balancing/blob/main/src/ras_balancer/core.py) · [Tests](https://github.com/radema/matrix_balancing/tree/main/tests). (`NumPy`, `SciPy`)
+- **[jem-credit-risk](https://github.com/radema/jem-credit-risk)** — Credit-risk experiment combining relational feature aggregation, chunked training, and a latent-space Joint Energy-Based Model. A tabular autoencoder gives the Langevin sampler a continuous space to explore. [Architecture](https://github.com/radema/jem-credit-risk/blob/master/docs/architecture/ARCHITECTURE.md) · [Companion essay](https://errediemme.substack.com/p/oltre-gli-llm-perche-ho-costruito). (`Polars`, `PyTorch`)
+- **[kaggle-store-sales-ts](https://github.com/radema/kaggle-store-sales-ts)** — Retail forecasting experiment: Ridge models the trend, LightGBM learns residuals, and closure rules gate predictions. Includes a separate experimental graph-model track and a [temporal validation harness](https://github.com/radema/kaggle-store-sales-ts/tree/master/src/validation). (`scikit-learn`, `LightGBM`)
 
-## 🛠️ Skills & Tools
+### Agent Tooling & Document Intelligence
 
-### 💡 **Languages & Technologies:**
-- **Python** | **SQL**  | **Scikit-Learn**
-- **Pandas** | **NumPy** | **Matplotlib** | **Seaborn** | **Plotly**
-- **Docker** | **AWS** | **GCP** | 
+- **[skill-manager](https://github.com/radema/skill-manager)** — CLI for fetching, syncing, and removing local skill collections from GitHub; sparse checkout retrieves the `skills/` directory by default. [Integration tests](https://github.com/radema/skill-manager/blob/master/tests/test_integration.py) exercise Git operations against local fixtures. (`Python`)
+- **[agent_cookbook](https://github.com/radema/agent_cookbook)** — Document-intelligence lab, built as notebooks rather than a packaged library: Docling parses PDFs, LlamaIndex retrieves and reranks chunks, and Pydantic structures responses. [Event-based RAG workflow](https://github.com/radema/agent_cookbook/blob/main/notebook/src/RAGWorkflow.py). (`Python`)
 
-### 📊 **Data Science Tools:**
-- **Machine Learning**: Supervised & Unsupervised Learning, Natural Language Processing (NLP)
-- **Data Visualization**: Interactive Dashboards, Reporting & Analytics
-- **Big Data**: Hadoop, Spark
-- **Data Engineering**: ETL pipelines, Databases (SQL & NoSQL)
+### Writing & Technical Notes
 
-### ⚙️ **Methodologies:**
-- **Agile** | **Scrum** | **Project Management** | **Data-Driven Decision Making**
-
----
-<!--
-## 📚 Selected Projects
-
-Here are some of my most recent personal projects and contributions to the open-source community:
-
-### 📊 [**Project Name**](https://github.com/yourusername/project)
-- **Description**: A brief description of what the project does, the problem it solves, and why it's exciting or unique.
-- **Technologies Used**: Python, TensorFlow, Scikit-learn, Pandas
-- **Key Features**:
-  - Feature 1
-  - Feature 2
-  - Feature 3
-- **Status**: Completed / In Progress
-- **Link**: [View on GitHub](https://github.com/yourusername/project)
-
-### 🔍 [**Project Name**](https://github.com/yourusername/project)
-- **Description**: A brief description of what the project does, the problem it solves, and why it's exciting or unique.
-- **Technologies Used**: R, Shiny, Plotly
-- **Key Features**:
-  - Feature 1
-  - Feature 2
-  - Feature 3
-- **Status**: Completed / In Progress
-- **Link**: [View on GitHub](https://github.com/yourusername/project)
-
----
--->
-## 💬 Connect With Me
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/rauldemaio/)
-- 📧 [Email](mailto:raul.demaio@openeconomics.eu)
-
-<!--
----
-
-## 👾 Open Source Contributions
-
-I actively contribute to open-source projects that align with my interests in **data science**, **machine learning**, and **economic modeling**. Below are some repositories that I’ve contributed to:
-
-- [**Repository Name**](https://github.com/opensource/repository)
-- [**Repository Name**](https://github.com/opensource/repository)
-- [**Repository Name**](https://github.com/opensource/repository)
-
----
--->
-## 🧰 My GitHub Stats
-
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=radema&show_icons=true&hide_title=true&count_private=true&hide=prs)
+- **[Un anno con i coding agents: ora il collo di bottiglia sono io](https://errediemme.substack.com/p/un-anno-con-i-coding-agents-ora-il)** — A year of changing agent workflows: what I retired, what needed maintenance, and where human decisions remain essential. *Italian.*
+- **[GEAS-AI postmortem](https://github.com/radema/geas-ai#-project-post-mortem-lessons-learned)** — An archived governance experiment using signed specifications and evidence ledgers; why I concluded that Git and GPG already covered much of the intended value.
+- **[Preserving trade history while introducing explicit cash](https://github.com/radema/finance-os/blob/main/.scratch/gbi-v1/adr/0001-bucket-cash-ledger.md)** — A short architecture decision on keeping historical trades intact while making cash movements explicit and replayable.
 
 ---
 
-### Thanks for visiting my profile! Feel free to check out my repositories, and don’t hesitate to reach out to me if you have any questions or collaboration ideas. 😊
+[Substack · ErreDiEmme](https://errediemme.substack.com/) · [LinkedIn](https://www.linkedin.com/in/rauldemaio/)
